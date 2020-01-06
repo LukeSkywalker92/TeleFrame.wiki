@@ -4,6 +4,8 @@ The Sunfounder 10.1 inch HDMI touch display permanently shows "No signal" when t
 
 To ensure that the display turns off when using the _toggleMonitor_ function, a hardware extension is necessary. Starting with TeleFrame version 2.1 this can be controlled via a screen configuration file.
 
+With an optocoupler and a resistor, switched via a configurable GPIO port of the Raspberry Pi, we simulate the operation of the on/off-switch of the display. 
+
 # Hardware requirements
 
 The following components are used in this tutorial:
