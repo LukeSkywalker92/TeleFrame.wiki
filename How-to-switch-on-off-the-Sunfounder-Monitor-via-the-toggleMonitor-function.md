@@ -11,7 +11,7 @@ The following components are used in this tutorial:
 - An optocoupler KB817 DIL/DIP
 - A metal film resistor 220 Ohm 
 - Four jumper wires female 10 cm
-- Some electrical tape
+- Some insulating tape
 
 Also a soldering iron and some solder is required.
 
