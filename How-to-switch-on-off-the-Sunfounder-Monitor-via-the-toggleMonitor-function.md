@@ -15,6 +15,22 @@ The following components are used in this tutorial:
 
 Also a soldering iron and some solder is required.
 
+# Software requirements
+
+...
+
+# Building instruction
+
+...
+
+# Functional test
+
+...
+
+# TeleFrame configuration
+
+...
+
 
 
 
