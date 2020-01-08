@@ -36,6 +36,7 @@ Raspberry Pi Details:
   *--> Raspberry Pi 4 Model B Rev 1.1
   * This Raspberry Pi supports user-level GPIO access.
 ```
+Die Kompatibilität läßt sich an korrekten werden in der Zeile Type erkennen `Type: Unknown17, Revision: 01, Memory: 0MB, Maker: Sony`.
 
 To update you should first check if a new package is available in the meantime. The easiest way to do this is to execute the following command `sudo apt-get update && apt-get upgrade`.
 
@@ -99,6 +100,8 @@ This is especially helpful because Wiring Pi does not number the GPIO pins in BC
 If the TeleFrame Application is installed via the installer script, Wiring Pi will be installed automatically in the future, so this section will lose relevance.
 
 # Building instruction
+
+...
 
 ...
 
