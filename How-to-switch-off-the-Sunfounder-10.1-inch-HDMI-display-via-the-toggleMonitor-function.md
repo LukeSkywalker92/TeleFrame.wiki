@@ -36,7 +36,7 @@ Raspberry Pi Details:
   *--> Raspberry Pi 4 Model B Rev 1.1
   * This Raspberry Pi supports user-level GPIO access.
 ```
-Die Kompatibilität läßt sich an korrekten werden in der Zeile Type erkennen `Type: Unknown17, Revision: 01, Memory: 0MB, Maker: Sony`.
+The compatibility can be recognized by correct values in the line `Type: Unknown17, Revision: 01, Memory: 0MB, Maker: Sony`.
 
 To update you should first check if a new package is available in the meantime. The easiest way to do this is to execute the following command `sudo apt-get update && apt-get upgrade`.
 
