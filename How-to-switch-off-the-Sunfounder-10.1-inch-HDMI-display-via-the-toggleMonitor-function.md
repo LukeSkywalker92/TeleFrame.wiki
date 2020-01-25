@@ -102,7 +102,7 @@ If the TeleFrame Application is installed via the installer script, Wiring Pi wi
 # Building instruction
 
 ...
-https://user-images.githubusercontent.com/8607903/73121442-864d6300-3f7a-11ea-999d-e9529bc468f4.png
+![pcb](https://user-images.githubusercontent.com/8607903/73121442-864d6300-3f7a-11ea-999d-e9529bc468f4.png)
 ...
 ![Sunfounder PCB](https://user-images.githubusercontent.com/8607903/71767195-f469b180-2f09-11ea-9478-c3522bf2f472.jpg)
 
