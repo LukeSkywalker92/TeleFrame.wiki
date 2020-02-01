@@ -95,7 +95,7 @@ You can use the command `gpio readall` to view the current configuration of your
 +-----+-----+---------+------+---+---Pi 4B--+---+------+---------+-----+-----+
 ```
 
-This is especially helpful because Wiring Pi does not number the GPIO pins in BCM format. In the later definition of the GPIO pin to be used it is necessary to specify the wPi number.
+This is especially helpful because Wiring Pi does not number the GPIO pins in BCM format. In the later definition of the GPIO pin to be used it is necessary to specify the wPi number. In this turorial we will use wpi 29.
 
 If the TeleFrame Application is installed via the installer script, Wiring Pi will be installed automatically in the future, so this section will lose relevance.
 
