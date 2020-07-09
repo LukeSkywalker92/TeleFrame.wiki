@@ -1,6 +1,6 @@
 # Introduction
 
-The [Waveshare 10.1inch HDMI LCD (B) HDMI touch display](https://www.waveshare.com/wiki/10.1inch_HDMI_LCD_(B)_(with_case)) regulary freezes when the HDMI port is turned on by TeleFrames _toggleMonitor_ function.
+The [Waveshare 10.1inch HDMI LCD (B) touch display](https://www.waveshare.com/wiki/10.1inch_HDMI_LCD_(B)_(with_case)) regulary freezes when the HDMI port is turned on by TeleFrames _toggleMonitor_ function.
 
 To ensure that the display continues working after toggleMonitor on function, some files should be changed as shown here.
 
