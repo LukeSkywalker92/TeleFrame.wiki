@@ -6,7 +6,7 @@ To ensure that the display continues working after toggleMonitor on function, so
 
 # Raspbian software changes
 
-/boot/config.txt
+**/boot/config.txt**
 add this to the end of file
 
 ```
@@ -31,7 +31,8 @@ hdmi_force_hotplug=1
 ```
 
 To prevent screen blanking for any circumstances I had to change (add befor exit)
-/etc/rc.local
+
+**/etc/rc.local**
 
 ```
 xset s off
@@ -40,7 +41,7 @@ xset -dpms
 
 # TeleFrame configuration
 
-~/TeleFrame/config
+**~/TeleFrame/config/config.json**
 add this or ammend existing one to
 
 ```
@@ -48,7 +49,7 @@ add this or ammend existing one to
 ```
 
 
-~/TeleFrame/config/screens/hdmi_default.js
+**~/TeleFrame/config/screens/hdmi_default.js**
 ammend resolution to
 
 ```
